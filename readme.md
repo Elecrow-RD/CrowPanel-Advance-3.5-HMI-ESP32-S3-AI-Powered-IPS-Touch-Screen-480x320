@@ -10,7 +10,8 @@
 
 ### 1, Product picture
 
-![Crowpanel Advance 3.5 inch HMI display support Meshtastic](https://www.elecrow.com/media/catalog/product/cache/9e67447b006ee4d9559353b91d12add5/e/s/esp32_advance_hmi_03_dis01835a_1.jpg)
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/173a73fe-fb15-404a-8ef9-0efe4c740064" />
+
 
 ### 2, Product version number
 
