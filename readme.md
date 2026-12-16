@@ -10,7 +10,8 @@
 
 ### 1, Product picture
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/173a73fe-fb15-404a-8ef9-0efe4c740064" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/69858562-f777-4805-88fa-50ff95f87f93" />
+
 
 
 ### 2, Product version number
@@ -20,8 +21,7 @@
 | 1    | V1.0     | V1.0     | old |
 | 2    | V1.2     | V1.2     | old |
 | 3    | V1.3     | V1.3     | old |
-| 4    | V1.4     | V1.3     | old |
-| 5    | V2.2     | V2.2     | latest |
+| 4    | V1.4     | V1.3     | latest |
 ### Version update points:
 
 **V1.2 upgraded**, optimized the amplifier circuit, better sound quality, and use IO21 to control mute. i2s_mic changed to two pins IO9 and IO10 control.
@@ -30,11 +30,7 @@
 
 **Version 1.4** is simply an update to the previous version that modifies the packaging of the touchscreen FPC connector. There are no other differences.
 
-**Version 2.2** 
-For the latest v2.2 board, the following modifications need to be made:   
-`#define TFT_MISO 33`   
-`#define TOUCH_CS 12`   
-ESP32-WROOM-32-N4 Upgrade Chip Module **ESP32-WROVER-B**.
+
 
 ### 3, product information
 
