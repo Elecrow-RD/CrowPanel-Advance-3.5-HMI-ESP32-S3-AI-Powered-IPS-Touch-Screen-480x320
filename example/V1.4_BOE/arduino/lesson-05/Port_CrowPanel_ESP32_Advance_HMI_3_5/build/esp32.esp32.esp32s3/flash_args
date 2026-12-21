@@ -1,0 +1,5 @@
+--flash-mode dio --flash-freq 80m --flash-size 16MB  
+0x0 Port_CrowPanel_ESP32_Advance_HMI_3_5.ino.bootloader.bin  
+0x8000 Port_CrowPanel_ESP32_Advance_HMI_3_5.ino.partitions.bin  
+0xe000 boot_app0.bin  
+0x10000 Port_CrowPanel_ESP32_Advance_HMI_3_5.ino.bin 

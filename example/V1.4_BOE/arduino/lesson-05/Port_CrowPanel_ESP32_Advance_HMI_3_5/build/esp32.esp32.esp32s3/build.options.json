@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..,..\\..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,FlashMode=qio",
+  "hardwareFolders": "C:\\Users\\admin\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8,C:\\Users\\admin\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.8",
+  "otherLibrariesFolders": "G:\\S3_Video_Optimize\\Small_Course_Test\\Arduino_3.5_BOE\\libraries,C:\\Users\\admin\\Documents\\Arduino\\libraries",
+  "sketchLocation": "G:\\S3_Video_Optimize\\Small_Course_Test\\Arduino_3.5_BOE\\lesson-05\\Port_CrowPanel_ESP32_Advance_HMI_3_5"
+}
